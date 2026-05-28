@@ -1,0 +1,7 @@
+interface/.clang-format
+interface/compile_flags.txt
+interface/CMakeLists.txt
+interface/build/Makefile
+interface/build/cmake_install.cmake
+interface/build/CMakeCache.txt
+interface/build/CMakeFiles
