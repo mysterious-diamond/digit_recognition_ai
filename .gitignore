@@ -5,3 +5,5 @@ interface/build/Makefile
 interface/build/cmake_install.cmake
 interface/build/CMakeCache.txt
 interface/build/CMakeFiles
+ai/Cargo.lock
+ai/target
